@@ -1,0 +1,20 @@
+{
+  "iri": "cc8efc0b-c83b-4c9c-9e62-859397bf57e9",
+  "types": [
+    "http://dataspecer.com/resources/local/package"
+  ],
+  "userMetadata": {
+    "label": {
+      "cs": "subsubdir"
+    },
+    "description": {}
+  },
+  "metadata": {
+    "creationDate": "2025-08-01T00:33:26.946Z",
+    "modificationDate": "2025-08-01T00:33:46.708Z"
+  },
+  "_version": 2,
+  "_exportVersion": 1,
+  "_exportedAt": "2025-08-01T00:34:23.693Z",
+  "_exportedBy": "http://localhost:3100"
+}

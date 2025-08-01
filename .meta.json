@@ -1,0 +1,20 @@
+{
+  "iri": "9d183174-18e8-4b68-b6fd-1d4aa5aec94d",
+  "types": [
+    "http://dataspecer.com/resources/local/package"
+  ],
+  "userMetadata": {
+    "label": {
+      "cs": "Test-new-git-Export"
+    },
+    "description": {}
+  },
+  "metadata": {
+    "creationDate": "2025-08-01T00:32:57.142Z",
+    "modificationDate": "2025-08-01T00:34:21.719Z"
+  },
+  "_version": 2,
+  "_exportVersion": 1,
+  "_exportedAt": "2025-08-01T00:34:23.693Z",
+  "_exportedBy": "http://localhost:3100"
+}

@@ -1,0 +1,18 @@
+{
+  "iri": "98440a28-d671-4de0-a0c3-929a18b1e010",
+  "types": [
+    "http://dataspecer.com/resources/local/application-graph"
+  ],
+  "userMetadata": {
+    "label": {},
+    "description": {}
+  },
+  "metadata": {
+    "creationDate": "2025-08-01T00:33:08.799Z",
+    "modificationDate": "2025-08-01T00:33:09.034Z"
+  },
+  "_version": 2,
+  "_exportVersion": 1,
+  "_exportedAt": "2025-08-01T00:34:23.681Z",
+  "_exportedBy": "http://localhost:3100"
+}
